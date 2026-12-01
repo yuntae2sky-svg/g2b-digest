@@ -1,10 +1,12 @@
-# 해양수산부 게시판 (2026-11-30 11:41 KST 생성)
+# 해양수산부 게시판 (2026-12-01 18:54 KST 생성)
 
-## 신규 (0건)
+## 신규 (1건)
+- [입찰] (긴급사전규격공고) 2027년 수산물 자조금 단체 운영·관리 | 수산정책과 | 게시 2026-11-30 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69617&menuSeq=379&bbsSeq=13
 
 ## 마감임박 D-3 이내 (0건)
 
-## 유효 (13건)
+## 유효 (14건)
+- [입찰] (긴급사전규격공고) 2027년 수산물 자조금 단체 운영·관리 | 수산정책과 | 게시 2026-11-30 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69617&menuSeq=379&bbsSeq=13
 - [입찰] (긴급사전규격공고) 민간기관 활용 수산물 방사능 분석 | 운영지원과 | 게시 2026-11-26 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69568&menuSeq=379&bbsSeq=13
 - [입찰] (긴급사전규격공고) 민간기관 활용 수산물 방사능 시료채취 | 운영지원과 | 게시 2026-11-26 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69567&menuSeq=379&bbsSeq=13
 - [입찰] (긴급사전규격공고) 제2차 수산부산물 재활용 기본계획 | 운영지원과 | 게시 2026-11-26 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69565&menuSeq=379&bbsSeq=13
