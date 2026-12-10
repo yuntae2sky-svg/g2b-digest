@@ -1,10 +1,14 @@
-# 해양수산부 게시판 (2026-12-09 14:39 KST 생성)
+# 해양수산부 게시판 (2026-12-10 18:31 KST 생성)
 
-## 신규 (0건)
+## 신규 (2건)
+- [입찰] (긴급입찰공고) 2027년도 수산물 자조금 단체 운영관리 | 수산정책과 | 게시 2026-12-09 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69793&menuSeq=379&bbsSeq=13
+- [입찰] (입찰취소공고) 2027년도 수산물 자조금 단체 운영관리 | 수산정책과 | 게시 2026-12-09 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69792&menuSeq=379&bbsSeq=13
 
 ## 마감임박 D-3 이내 (0건)
 
-## 유효 (17건)
+## 유효 (19건)
+- [입찰] (긴급입찰공고) 2027년도 수산물 자조금 단체 운영관리 | 수산정책과 | 게시 2026-12-09 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69793&menuSeq=379&bbsSeq=13
+- [입찰] (입찰취소공고) 2027년도 수산물 자조금 단체 운영관리 | 수산정책과 | 게시 2026-12-09 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69792&menuSeq=379&bbsSeq=13
 - [입찰] (긴급입찰공고) 2027년 수산물 자조금 단체 운영·관리 | 수산정책과 | 게시 2026-12-07 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69778&menuSeq=379&bbsSeq=13
 - [입찰] (긴급입찰재공고)국가어항·어촌 미래 기후변화 대응 중장기 정책 수립 용역 | 운영지원과 | 게시 2026-12-03 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69737&menuSeq=379&bbsSeq=13
 - [입찰] (긴급입찰공고)민간기관 활용 수산물 방사능 분석 | 운영지원과 | 게시 2026-12-03 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69733&menuSeq=379&bbsSeq=13
