@@ -1,12 +1,18 @@
-# 해양수산부 게시판 (2026-12-10 18:31 KST 생성)
+# 해양수산부 게시판 (2026-12-11 19:53 KST 생성)
 
-## 신규 (2건)
-- [입찰] (긴급입찰공고) 2027년도 수산물 자조금 단체 운영관리 | 수산정책과 | 게시 2026-12-09 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69793&menuSeq=379&bbsSeq=13
-- [입찰] (입찰취소공고) 2027년도 수산물 자조금 단체 운영관리 | 수산정책과 | 게시 2026-12-09 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69792&menuSeq=379&bbsSeq=13
+## 신규 (4건)
+- [공지사항] 2027년도 해양수산연구개발사업 신규과제 통합 공고 | 해양수산과학기술정책과 | 게시 2026-12-11 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69845&menuSeq=375&bbsSeq=9
+- [공지사항] 2027년 대한민국 수산대전 참여 유통업체 모집 공고 | 유통정책과 | 게시 2026-12-11 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69834&menuSeq=375&bbsSeq=9
+- [입찰] (긴급입찰공고) 2027년도 수산물 자조금 단체 운영관리 | 수산정책과 | 게시 2026-12-11 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69836&menuSeq=379&bbsSeq=13
+- [입찰] (입찰취소공고) 2027년도 수산물 자조금 단체 운영관리 | 수산정책과 | 게시 2026-12-11 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69835&menuSeq=379&bbsSeq=13
 
 ## 마감임박 D-3 이내 (0건)
 
-## 유효 (19건)
+## 유효 (23건)
+- [공지사항] 2027년도 해양수산연구개발사업 신규과제 통합 공고 | 해양수산과학기술정책과 | 게시 2026-12-11 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69845&menuSeq=375&bbsSeq=9
+- [공지사항] 2027년 대한민국 수산대전 참여 유통업체 모집 공고 | 유통정책과 | 게시 2026-12-11 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69834&menuSeq=375&bbsSeq=9
+- [입찰] (긴급입찰공고) 2027년도 수산물 자조금 단체 운영관리 | 수산정책과 | 게시 2026-12-11 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69836&menuSeq=379&bbsSeq=13
+- [입찰] (입찰취소공고) 2027년도 수산물 자조금 단체 운영관리 | 수산정책과 | 게시 2026-12-11 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69835&menuSeq=379&bbsSeq=13
 - [입찰] (긴급입찰공고) 2027년도 수산물 자조금 단체 운영관리 | 수산정책과 | 게시 2026-12-09 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69793&menuSeq=379&bbsSeq=13
 - [입찰] (입찰취소공고) 2027년도 수산물 자조금 단체 운영관리 | 수산정책과 | 게시 2026-12-09 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69792&menuSeq=379&bbsSeq=13
 - [입찰] (긴급입찰공고) 2027년 수산물 자조금 단체 운영·관리 | 수산정책과 | 게시 2026-12-07 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=69778&menuSeq=379&bbsSeq=13
