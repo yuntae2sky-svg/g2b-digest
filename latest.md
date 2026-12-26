@@ -1,8 +1,11 @@
-# 나라장터 입찰·낙찰 요약 (2026-12-25 09:25 KST 생성)
+# 나라장터 입찰·낙찰 요약 (2026-12-27 08:49 KST 생성)
 
 ## ⚠ 수집 오류 (결과가 불완전할 수 있음)
-- getBidPblancListInfoServcPPSSrch 순환여과: RemoteDisconnected Remote end closed connection without response
+- getBidPblancListInfoCnstwkPPSSrch 양식장: RemoteDisconnected Remote end closed connection without response
+- getBidPblancListInfoServcPPSSrch RAS: RemoteDisconnected Remote end closed connection without response
+- getScsbidListSttusCnstwkPPSSrch 양식장: RemoteDisconnected Remote end closed connection without response
 - getScsbidListSttusServcPPSSrch 순환여과: RemoteDisconnected Remote end closed connection without response
+- getScsbidListSttusServcPPSSrch 스마트양식: RemoteDisconnected Remote end closed connection without response
 
 ## 🆕 신규 입찰공고 (0건)
 
