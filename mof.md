@@ -1,7 +1,11 @@
-# 해양수산부 게시판 (2026-12-30 10:51 KST 생성)
+# 해양수산부 게시판 (2026-12-31 10:41 KST 생성)
 
-## 신규 (1건)
-- [공지사항] 2027년도 수산물 스마트가공 고도화를 위한 Physical AI 적용 기술개발 사업 신규과제 선정계획 공고 | 수출가공진흥과 | 게시 2026-12-30 | 마감 미확인(본문/첨부 확인 필요) | https://www.mof.go.kr/doc/ko/selectDoc.do?docSeq=70144&menuSeq=375&bbsSeq=9
+## ⚠ 수집 오류 (결과가 불완전할 수 있음)
+- 공지사항: 접속 실패 URLError <urlopen error timed out>
+- 입찰: 접속 실패 URLError <urlopen error timed out>
+- 고시/공고: 접속 실패 URLError <urlopen error timed out>
+
+## 신규 (0건)
 
 ## 마감임박 D-3 이내 (0건)
 
